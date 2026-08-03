@@ -81,17 +81,17 @@ pranay = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=pranay-prog&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=pranay-prog&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" width="48%" />
 <img src="https://streak-stats.demolab.com/?user=pranay-prog&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" width="48%" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranay-prog&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=8" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranay-prog&theme=tokyonight&hide_border=true&include_all_commits=true&layout=compact&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=8" width="45%" />
 <img src="https://github-readme-stats.vercel.app/api/wakatime?username=pranay-prog&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&layout=compact" width="45%" />
 
 </div>
 
-> 💡 To show real lines-of-code contributed (not just repo count), add **[github-readme-stats "lines of code" via wakatime](https://github.com/anmol098/waka-readme-stats)** — it auto-commits a `WakaReadme` badge tracking LOC/time per language across your active repos. Native GitHub stats APIs don't expose true LOC counts, only commit/PR/star counts.
+> 💡 Stats above count public activity only. To show real lines-of-code contributed, add **[github-readme-stats "lines of code" via wakatime](https://github.com/anmol098/waka-readme-stats)** — it auto-commits a `WakaReadme` badge tracking LOC/time per language across your active repos. Native GitHub stats APIs don't expose true LOC counts, only commit/PR/star counts.
 
 ---
 
@@ -109,9 +109,11 @@ pranay = {
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pranay-prog&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![GitHub Contribution Graph](https://ghchart.rshah.org/a78bfa/pranay-prog)](https://github.com/pranay-prog)
 
 </div>
+
+> ⚠️ If this graph is blank too, GitHub's counting your contributions as private (repo-level setting) or the chart-rendering service is rate-limited — both are external, not a bug in the README. It self-heals once the service refreshes.
 
 ---
 
