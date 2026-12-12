@@ -2,6 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Pranay%20Jain&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer%20%7C%20Backend%20Developer&descAlignY=58&descAlign=50" />
 
+<a href="https://pranay-prog.github.io"><img src="https://img.shields.io/badge/Portfolio-4D4C43?style=for-the-badge" alt="Portfolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/pranay-jain-5346b7325/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
 <a href="mailto:pranayjain2121@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
 <a href="https://github.com/pranay-prog"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;
